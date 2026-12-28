@@ -1,0 +1,5 @@
+print("=" * 30)
+print("Van toc:    v = s / t")
+print("Trong luc:  P = m * g")
+print("Dinh luat Ohm: I = U / R")
+print("=" * 30)
