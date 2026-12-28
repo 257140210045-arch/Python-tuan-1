@@ -1,0 +1,7 @@
+x = int(input())
+y = int(input())
+z = int(input())
+
+M = 12 * x + y + 16 * z
+
+print("M =", M, "g/mol")
