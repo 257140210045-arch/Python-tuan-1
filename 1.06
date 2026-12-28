@@ -1,0 +1,6 @@
+t = float(input())
+
+met = 340 * t
+km = met / 1000
+
+print("Khoang cach:", round(met, 2), "m =", round(km, 2), "km")
