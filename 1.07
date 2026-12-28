@@ -1,0 +1,7 @@
+m = float(input())
+
+muoi = m * 0.9 / 100
+nuoc = m - muoi
+
+print("Muoi:", round(muoi, 2), "g")
+print("Nuoc:", round(nuoc, 2), "g")
