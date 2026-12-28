@@ -1,0 +1,9 @@
+m = float(input())
+
+trai_dat = m * 9.8
+mat_trang = m * 1.62
+ti_so = trai_dat / mat_trang
+
+print("Trai Dat:", round(trai_dat, 2), "N")
+print("Mat Trang:", round(mat_trang, 2), "N")
+print("Ti so:", round(ti_so, 2))
