@@ -1,0 +1,10 @@
+a = int(input())
+b = int(input())
+
+chu_vi = (a + b) * 2
+dien_tich = a * b
+tien = chu_vi * 45000
+
+print("Chu vi:", chu_vi, "m")
+print("Dien tich:", dien_tich, "m2")
+print("Tien luoi:", tien, "dong")
